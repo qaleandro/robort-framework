@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.6 on win32)" generated="2025-09-10T14:07:30.294337" rpa="false" schemaversion="5">
+<suite id="s1" name="Login-Heroku" source="C:\Zona de Teste\.Nova\Robot Framework\projeto_01\tests\login-heroku.robot">
+<test id="s1-t1" name="Autenticação de usuário no Heroku com sucesso" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:33.126517" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<msg time="2025-09-10T14:07:34.870700" level="WARN">The chromedriver version (139.0.7258.68) detected in PATH at C:\Zona de Teste\Estudo - Robot\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (140.0.7339.82); currently, chromedriver 140.0.7339.82 is recommended for chrome 140.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-10T14:07:33.125214" elapsed="7.664043"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-10T14:07:40.795586" elapsed="0.109575"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:40.907154" level="INFO">Typing text 'tomsmith' into text field '//*[@id="username"]'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-10T14:07:40.906083" elapsed="0.352507"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:41.261781" level="INFO">Typing text 'SuperSecretPassword!' into text field '//*[@id="password"]'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>SuperSecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-10T14:07:41.259968" elapsed="0.353313"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:41.615190" level="INFO">Clicking button '//*[@id="login"]/button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-10T14:07:41.614401" elapsed="0.922113"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-10T14:07:44.538087" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-10T14:07:42.537361" elapsed="2.000954"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${SUCCESS_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-09-10T14:07:44.539094" elapsed="0.068017"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:44.665674" level="INFO">Element '//*[@id="flash"]' contains text 'You logged into a secure area!'.</msg>
+<arg>${SUCCESS_MESSAGE}</arg>
+<arg>You logged into a secure area!</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-09-10T14:07:44.608040" elapsed="0.057892"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-10T14:07:44.837542" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-10T14:07:44.666841" elapsed="0.170971"/>
+</kw>
+<doc>Teste de autenticação de uauário com sucesso</doc>
+<status status="PASS" start="2025-09-10T14:07:33.122453" elapsed="11.716808"/>
+</test>
+<status status="PASS" start="2025-09-10T14:07:30.299484" elapsed="14.542594"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login-Heroku" id="s1" pass="1" fail="0" skip="0">Login-Heroku</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-10T14:07:34.870700" level="WARN">The chromedriver version (139.0.7258.68) detected in PATH at C:\Zona de Teste\Estudo - Robot\chromedriver-win64\chromedriver.exe might not be compatible with the detected chrome version (140.0.7339.82); currently, chromedriver 140.0.7339.82 is recommended for chrome 140.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>

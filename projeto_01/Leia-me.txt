@@ -1,0 +1,4 @@
+Robotframework utilizado como ferramenta para construção dos robôs de testes.
+
+Este projeto demonstra a criação de um caso de teste simples: realizar login utilizando usuário e senha válidos e, em seguida, validar a autenticação por meio da captura da página resultante, que é usada como asserção do teste.
+Além disso, é apresentado o relatório gerado automaticamente pela ferramenta, destacando os resultados da execução.

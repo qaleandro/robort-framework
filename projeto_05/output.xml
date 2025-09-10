@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.6 on win32)" generated="2025-09-07T14:44:59.438324" rpa="false" schemaversion="5">
+<suite id="s1" name="2 Login De Usuario" source="C:\Zona de Teste\.Nova\Robot Framework\projeto_05\2_login_de_usuario.robot">
+<test id="s1-t1" name="Scenario: Autenticação de usuário com sucesso" line="26">
+<kw name="Given Eu estou na página de login de usuário">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:00.447783" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${URL_LOGINPAGE}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-07T14:45:00.447143" elapsed="6.086485"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-07T14:45:06.534696" elapsed="0.090239"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:06.807015" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/1_login_de_usuarios/1_Abrir_pagina_de_login.png"&gt;&lt;img src="screenshots/1_login_de_usuarios/1_Abrir_pagina_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${SCREENSHOT_FOLDER}/1_Abrir_pagina_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-07T14:45:06.626443" elapsed="0.180821"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:00.445287" elapsed="6.362284"/>
+</kw>
+<kw name="And Eu preencho o campo de nome de usuário">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-07T14:45:08.813603" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-07T14:45:06.811903" elapsed="2.001944"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:08.814850" level="INFO">Typing text 'Admin' into text field '//*[@id="app"]/div[1]/div/div[1]/div/div[2]/div[2]/form/div[1]/div/div[2]/input'.</msg>
+<arg>${INPUT_USERNAME}</arg>
+<arg>Admin</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-07T14:45:08.814190" elapsed="0.227130"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:09.146739" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/1_login_de_usuarios/2_%20Preencher_nome_do_usuario.png"&gt;&lt;img src="screenshots/1_login_de_usuarios/2_%20Preencher_nome_do_usuario.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${SCREENSHOT_FOLDER}/2_ Preencher_nome_do_usuario.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-07T14:45:09.041697" elapsed="0.105316"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:06.809511" elapsed="2.337778"/>
+</kw>
+<kw name="And Eu preencho o campo de senha de usuário">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-07T14:45:11.149129" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-07T14:45:09.148420" elapsed="2.000988"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:11.150268" level="INFO">Typing text 'admin123' into text field '//*[@id="app"]/div[1]/div/div[1]/div/div[2]/div[2]/form/div[2]/div/div[2]/input'.</msg>
+<arg>${INPUT_PASSWORD}</arg>
+<arg>admin123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-07T14:45:11.149768" elapsed="0.274337"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:11.553322" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/1_login_de_usuarios/3_Preencher_senha_do_usuario.png"&gt;&lt;img src="screenshots/1_login_de_usuarios/3_Preencher_senha_do_usuario.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${SCREENSHOT_FOLDER}/3_Preencher_senha_do_usuario.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-07T14:45:11.424447" elapsed="0.129105"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:09.147905" elapsed="2.405875"/>
+</kw>
+<kw name="When Eu solicito o acesso ao sistema">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-07T14:45:13.556338" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-07T14:45:11.554961" elapsed="2.001650"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:13.559180" level="INFO">Clicking element '//*[@id="app"]/div[1]/div/div[1]/div/div[2]/div[2]/form/div[3]/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-07T14:45:13.557976" elapsed="0.192054"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:15.083986" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/1_login_de_usuarios/4_Solicitar_acesso.png"&gt;&lt;img src="screenshots/1_login_de_usuarios/4_Solicitar_acesso.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${SCREENSHOT_FOLDER}/4_Solicitar_acesso.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-07T14:45:13.750445" elapsed="1.333780"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:11.554407" elapsed="3.530057"/>
+</kw>
+<kw name="Then Eu sou redirecionado para a página segura do sistema">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-07T14:45:17.086668" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-07T14:45:15.085925" elapsed="2.001236"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:17.118841" level="INFO">${CURRENT_URL} = https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index</msg>
+<var>${CURRENT_URL}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-09-07T14:45:17.088023" elapsed="0.031686"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${CURRENT_URL}</arg>
+<arg>${URL_SECUREPAGE}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2025-09-07T14:45:17.120684" elapsed="0.001009"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-07T14:45:17.374089" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="screenshots/1_login_de_usuarios/5_Autenticacao_realizada_com_sucesso.png"&gt;&lt;img src="screenshots/1_login_de_usuarios/5_Autenticacao_realizada_com_sucesso.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${SCREENSHOT_FOLDER}/5_Autenticacao_realizada_com_sucesso.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-07T14:45:17.122512" elapsed="0.251875"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:15.085405" elapsed="2.289226"/>
+</kw>
+<status status="PASS" start="2025-09-07T14:45:00.443156" elapsed="16.932393"/>
+</test>
+<status status="PASS" start="2025-09-07T14:44:59.443926" elapsed="17.935342"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="2 Login De Usuario" id="s1" pass="1" fail="0" skip="0">2 Login De Usuario</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

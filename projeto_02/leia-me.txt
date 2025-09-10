@@ -1,0 +1,1 @@
+Robot Framework em uma rotina de testes que possa reutilizar alguns passos para execução de vários. Para isso, podemos usar uma seção: Keywords

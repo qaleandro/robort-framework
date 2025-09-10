@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.6 on win32)" generated="2025-09-06T12:46:04.554148" rpa="false" schemaversion="5">
+<suite id="s1" name="Login-Heroku3" source="C:\Zona de Teste\.Nova\Robot Framework\projeto_03\test\login-heroku3.robot">
+<test id="s1-t1" name="Autenticação de usuário no Heroku com sucesso" line="10">
+<kw name="Start Video Recording" owner="ScreenCapLibrary">
+<msg time="2025-09-06T12:46:11.201105" level="INFO">Automatically setting a fps of 7.0</msg>
+<doc>Starts the recording of a video in the background with the specified ``name``.
+The recording can be stopped by calling the `Stop Video Recording` keyword.</doc>
+<status status="PASS" start="2025-09-06T12:46:09.044560" elapsed="2.161565"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:11.207718" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-06T12:46:11.207054" elapsed="6.335643"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:17.544595" level="INFO">Typing text 'tomsmith' into text field '//*[@id="username"]'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:17.543645" elapsed="0.391283"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:17.936377" level="INFO">Typing text 'SuperSecretPassword!' into text field '//*[@id="password"]'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>SuperSecretPassword!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:17.935753" elapsed="0.324464"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:18.261628" level="INFO">Clicking button '//*[@id="login"]/button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:18.261146" elapsed="0.942069"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${LOGIN_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-09-06T12:46:19.204685" elapsed="0.105067"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:19.365551" level="INFO">Element '//*[@id="flash"]' contains text 'You logged into a secure area!'.</msg>
+<arg>${LOGIN_MESSAGE}</arg>
+<arg>You logged into a secure area!</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-09-06T12:46:19.310871" elapsed="0.055340"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:19.483377" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-06T12:46:19.367256" elapsed="0.116370"/>
+</kw>
+<kw name="Stop Video Recording" owner="ScreenCapLibrary">
+<msg time="2025-09-06T12:46:19.512239" level="INFO" html="true">&lt;a href="recording_1.webm"&gt;&lt;video width="800px" autoplay&gt;&lt;source src="recording_1.webm" type="video/webm"&gt;&lt;/video&gt;&lt;/a&gt;</msg>
+<doc>Stops the video recording corresponding to the given ``alias`` and generates the file in WebM format. If no
+``alias`` is specified, the last opened recording will be closed. If there are more recordings with the same
+alias all of them will be closed. If ``embed`` argument was set to
+``True`` the video will be displayed in the log file.
+Furthermore, if the ``save_to_disk`` parameter is set to ``False``, the video will be embedded and available in
+the log file only.</doc>
+<status status="PASS" start="2025-09-06T12:46:19.484412" elapsed="0.028007"/>
+</kw>
+<doc>Teste de autenticação de usuário com sucesso</doc>
+<status status="PASS" start="2025-09-06T12:46:09.041538" elapsed="10.473075"/>
+</test>
+<test id="s1-t2" name="Acesso negado de usuário: senha inválida" line="22">
+<kw name="Start Video Recording" owner="ScreenCapLibrary">
+<msg time="2025-09-06T12:46:21.634419" level="INFO">Automatically setting a fps of 9.5</msg>
+<doc>Starts the recording of a video in the background with the specified ``name``.
+The recording can be stopped by calling the `Stop Video Recording` keyword.</doc>
+<status status="PASS" start="2025-09-06T12:46:19.517251" elapsed="2.120998"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:21.639725" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-06T12:46:21.639193" elapsed="6.587651"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:28.228048" level="INFO">Typing text 'tomsmith' into text field '//*[@id="username"]'.</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>tomsmith</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:28.227540" elapsed="0.620877"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:28.852204" level="INFO">Typing text 'CotiTeste2025!' into text field '//*[@id="password"]'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>CotiTeste2025!</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:28.850669" elapsed="0.456471"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:29.312779" level="INFO">Clicking button '//*[@id="login"]/button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-06T12:46:29.311888" elapsed="1.523038"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${LOGIN_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-09-06T12:46:30.840804" elapsed="0.159542"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:31.094813" level="INFO">Element '//*[@id="flash"]' contains text 'Your password is invalid!'.</msg>
+<arg>${LOGIN_MESSAGE}</arg>
+<arg>Your password is invalid!</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-09-06T12:46:31.001489" elapsed="0.093566"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-06T12:46:31.233090" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-06T12:46:31.097087" elapsed="0.136282"/>
+</kw>
+<kw name="Stop Video Recording" owner="ScreenCapLibrary">
+<msg time="2025-09-06T12:46:31.375028" level="INFO" html="true">&lt;a href="recording_2.webm"&gt;&lt;video width="800px" autoplay&gt;&lt;source src="recording_2.webm" type="video/webm"&gt;&lt;/video&gt;&lt;/a&gt;</msg>
+<doc>Stops the video recording corresponding to the given ``alias`` and generates the file in WebM format. If no
+``alias`` is specified, the last opened recording will be closed. If there are more recordings with the same
+alias all of them will be closed. If ``embed`` argument was set to
+``True`` the video will be displayed in the log file.
+Furthermore, if the ``save_to_disk`` parameter is set to ``False``, the video will be embedded and available in
+the log file only.</doc>
+<status status="PASS" start="2025-09-06T12:46:31.234674" elapsed="0.140621"/>
+</kw>
+<doc>Teste de negação de acesso para usuário com senha inválida</doc>
+<status status="PASS" start="2025-09-06T12:46:19.516004" elapsed="11.862224"/>
+</test>
+<status status="PASS" start="2025-09-06T12:46:04.558719" elapsed="26.825300"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login-Heroku3" id="s1" pass="2" fail="0" skip="0">Login-Heroku3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
